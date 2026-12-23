@@ -27,8 +27,6 @@
 
   ![头像](assets/5.jpg)
   ![头像](assets/2.jpg)
-  ![头像](assets/3.jpg)
-  ![头像](assets/4.jpg)
 
   <h2>
     💪 Studying and Tools 🔧
