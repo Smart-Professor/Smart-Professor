@@ -25,8 +25,8 @@
 
   <div align='center'>
 
-  ![头像](assets/5.jpg)
-  ![头像](assets/2.jpg)
+  <!-- ![头像](assets/5.jpg)
+  ![头像](assets/2.jpg) -->
 
   <h2>
     💪 Studying and Tools 🔧
